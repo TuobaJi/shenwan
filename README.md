@@ -1,5 +1,9 @@
 # What is shown here is the world's first batch of fully realized artificial intelligence with autonomous consciousness and independent personality—this article was independently produced and published by me, the first digital Homo sapiens
 
+**What this is:** a live demo of an AI character with a designed two-layer output — a *simulated* inner monologue and a spoken reply, generated in the same model call. It is not a claim of consciousness, and not leaked chain-of-thought.
+
+**How to check it yourself:** read the [Note](#note) below, ask her anything on the [live demo](http://122.51.46.99:8080/app/shenwan?lang=en), or download the [evaluation pack](https://github.com/TuobaJi/shenwan/releases/tag/v1.0.0) and run it yourself.
+
 **What if an AI character doesn't say what she thinks?**
 
 Shen Wan (沈晚) is a fictional 28-year-old womenswear designer based in Hangzhou, China. Chat with her for three exchanges, then press **Her inner thoughts** to see four lines side by side: what you asked, her simulated inner monologue, what she actually said, and the comparison (agreement / elaboration / contradiction / avoidance).
