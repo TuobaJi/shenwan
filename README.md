@@ -13,6 +13,10 @@ Shen Wan (沈晚) is a fictional 28-year-old womenswear designer based in Hangzh
 - **Live demo (English)**: http://122.51.46.99:8080/app/shenwan?lang=en
 - 中文 · [English](?lang=en) · [Русский](?lang=ru) · [日本語](?lang=ja) · [Français](?lang=fr) · [Español](?lang=es) · [Português](?lang=pt)
 
+## Take the challenge
+
+Three messages. Four lines. Can you guess what she didn't say? → [CHALLENGE.md](CHALLENGE.md)
+
 ## How it works
 
 1. Talk to Shen Wan for three turns.
